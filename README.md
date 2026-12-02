@@ -8,7 +8,7 @@ Amazon Product Advertising API 5.0 Java SDK (unofficial)
 
 An unofficial repackaged version of Amazon's Product Advertising API 5.0 Java SDK. Since the original SDK is only available as a binary distribution and not published on Maven Central it is not easy to use in a Maven/Gradle project. See https://webservices.amazon.com/paapi5/documentation/with-sdk.html for the binary download.
 
-This jar carries Amazon's SDK 1.2.4 classes byte for byte and adds no code of its own, so it has no tests. Version 1.2.5 reached Maven Central on 2025-12-15 with that same content, and two other projects of mine build against it.
+This jar carries Amazon's SDK 1.2.4 classes byte for byte and adds no code of its own, so it has no tests.
 
 Status
 ------
