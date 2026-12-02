@@ -8,7 +8,7 @@
 
     <name>${project.groupId}:${project.artifactId}</name>
 
-    <description>Repackaged version of Amazon's Product Advertising API 5.0 Java SDK</description>
+    <description>Unofficial repackaging of Amazon's Product Advertising API 5.0 Java SDK for Maven Central.</description>
     <url>https://github.com/osslabz/paapi5-java-sdk</url>
 
     <properties>
