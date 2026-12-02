@@ -27,3 +27,7 @@ Requires Java 17 or later.
 
 Amazon deprecated PA-API 5 on 2026-04-30 and retired it on 2026-05-15. SDK 1.2.4 is the last upstream release. This
 repo is frozen and takes no dependency updates.
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).
