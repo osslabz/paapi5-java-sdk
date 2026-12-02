@@ -1,24 +1,21 @@
 # PA-API 5 Java SDK
+
 [![License](https://img.shields.io/github/license/osslabz/paapi5-java-sdk)](LICENSE)
 [![Build](https://img.shields.io/github/actions/workflow/status/osslabz/paapi5-java-sdk/build-on-push.yml?branch=dev&label=build&logo=git)](https://github.com/osslabz/paapi5-java-sdk/actions/workflows/build-on-push.yml)
 [![Maven Central](https://img.shields.io/maven-central/v/net.osslabz/paapi5-java-sdk?label=Maven%20Central)](https://central.sonatype.com/artifact/net.osslabz/paapi5-java-sdk)
 
-An unofficial repackaged version of Amazon's Product Advertising API 5.0 Java SDK. Since the original SDK is only available as a binary distribution and not published on Maven Central it is not easy to use in a Maven/Gradle project. See https://webservices.amazon.com/paapi5/documentation/with-sdk.html for the binary download.
+Unofficial repackaging of Amazon's Product Advertising API 5.0 Java SDK for Maven Central. Amazon distributes the SDK
+only as a binary download, which is awkward to use in a Maven or Gradle project; see
+[Amazon's SDK page](https://webservices.amazon.com/paapi5/documentation/with-sdk.html).
 
-This jar carries Amazon's SDK 1.2.4 classes byte for byte and adds no code of its own, so it has no tests.
+The jar carries Amazon's SDK 1.2.4 classes unmodified and adds no code of its own, so it has no tests. It keeps the
+original, severely outdated dependency versions, because such upgrades can't be tested properly.
 
-Status
-------
+## Installation
 
-Amazon deprecated PA-API 5 on 2026-04-30 and retired it on 2026-05-15. Version 1.2.4, already repackaged here, is the last upstream SDK release that will ever exist. This repo is therefore frozen and no longer takes dependency updates.
-
-This project make the original SDK available on Maven Central with the following coordinates:
-
-Maven
-------
+Requires Java 17 or later.
 
 ```xml
-
 <dependency>
     <groupId>net.osslabz</groupId>
     <artifactId>paapi5-java-sdk</artifactId>
@@ -26,27 +23,7 @@ Maven
 </dependency>
 ```
 
-Snapshots
----------
+## Status
 
-Every push to `dev` publishes the next version as a `-SNAPSHOT` to Central's snapshot repository. Maven doesn't
-search that repository by default, so a build that wants a snapshot declares it:
-
-```xml
-<repositories>
-    <repository>
-        <id>central-snapshots</id>
-        <url>https://central.sonatype.com/repository/maven-snapshots/</url>
-        <releases>
-            <enabled>false</enabled>
-        </releases>
-        <snapshots>
-            <enabled>true</enabled>
-        </snapshots>
-    </repository>
-</repositories>
-```
-
-No modifications are made to the original classes, they are simply extracted and repackaged. 
-
-For now it also keeps the original dependency version (although they are severely outdated) because it's impossible to properly test such dependency upgrades.
+Amazon deprecated PA-API 5 on 2026-04-30 and retired it on 2026-05-15. SDK 1.2.4 is the last upstream release. This
+repo is frozen and takes no dependency updates.
