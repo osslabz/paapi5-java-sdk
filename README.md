@@ -1,10 +1,7 @@
-Amazon Product Advertising API 5.0 Java SDK (unofficial)
-===============
-![GitHub](https://img.shields.io/github/license/osslabz/paapi5-java-sdk)
-![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/osslabz/paapi5-java-sdk/build-on-push.yml?branch=dev&label=build&logo=git)
-![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/osslabz/paapi5-java-sdk/release.yml?branch=dev&label=perform-release&logo=semanticrelease)
-[![Reproducible Builds](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/jvm-repo-rebuild/reproducible-central/master/content/net/osslabz/paapi5-java-sdk/badge.json)](https://github.com/jvm-repo-rebuild/reproducible-central/blob/master/content/net/osslabz/paapi5-java-sdk/README.md)
-[![Maven Central](https://img.shields.io/maven-central/v/net.osslabz/paapi5-java-sdk?label=Maven%20Central)](https://search.maven.org/artifact/net.osslabz/paapi5-java-sdk)
+# PA-API 5 Java SDK
+[![License](https://img.shields.io/github/license/osslabz/paapi5-java-sdk)](LICENSE)
+[![Build](https://img.shields.io/github/actions/workflow/status/osslabz/paapi5-java-sdk/build-on-push.yml?branch=dev&label=build&logo=git)](https://github.com/osslabz/paapi5-java-sdk/actions/workflows/build-on-push.yml)
+[![Maven Central](https://img.shields.io/maven-central/v/net.osslabz/paapi5-java-sdk?label=Maven%20Central)](https://central.sonatype.com/artifact/net.osslabz/paapi5-java-sdk)
 
 An unofficial repackaged version of Amazon's Product Advertising API 5.0 Java SDK. Since the original SDK is only available as a binary distribution and not published on Maven Central it is not easy to use in a Maven/Gradle project. See https://webservices.amazon.com/paapi5/documentation/with-sdk.html for the binary download.
 
