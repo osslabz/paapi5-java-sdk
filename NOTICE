@@ -1,0 +1,9 @@
+paapi5-java-sdk
+
+This product repackages Amazon's Product Advertising API 5.0 Java SDK 1.2.4.
+Its classes ship unmodified.
+
+Product Advertising API 5.0 Java SDK
+  License: Apache-2.0
+  Copyright Amazon.com, Inc. or its affiliates
+  Source: https://webservices.amazon.com/paapi5/documentation/with-sdk.html
